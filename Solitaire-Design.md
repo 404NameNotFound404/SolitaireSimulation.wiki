@@ -24,7 +24,7 @@ It is impossible to calculate the probability of winning a game of Klondike soli
 * Milestone 5 – Multithreading capabilities 
 * End date – October 22nd 
 ## V. Solution
-a. Class diagram in Lucid Chart  
+a. Class diagram in Lucid Chart: could be found in issues in Team Document repository's issues
 b. Description
 > i. Game setup
 > > 1. There are seven tableaus each one with at least one face-up card and contain 1 to 7 cards respectively.  
