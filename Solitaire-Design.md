@@ -15,3 +15,13 @@ It is impossible to calculate the probability of winning a game of Klondike soli
 * Designing a GUI for the game. 
 * Making an AI learn after games to improve strategies by themselves. 
 * Making a game where a user can determine individual moves. 
+### Milestone
+* Start date – October 6th, 2020 
+* Milestone 1 – Finish all the entity classes 
+* Milestone 2 – Finish the java implementation of all classes including a driver to play the game 
+* Milestone 3 – Create a minimally functional simulation with a basic strategy 
+* Milestone 4 – Add more elaborate strategies to improve the simulation 
+* Milestone 5 – Multithreading capabilities 
+* End date – October 22nd 
+### Solution
+> Class diagram
