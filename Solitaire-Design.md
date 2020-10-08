@@ -24,4 +24,4 @@ It is impossible to calculate the probability of winning a game of Klondike soli
 * Milestone 5 – Multithreading capabilities 
 * End date – October 22nd 
 ### Solution
-> Class diagram
+> Class diagram[Class_diagram](https://lucid.app/lucidchart/4d0d9716-526a-45ed-a1b5-89818a21822c/edit?shared=true&existing=1&token=cb792cd9d65ca34bb15f19abc444e01282d41d09-eml%3Dhellothaomy%2540gmail.com%26ts%3D1602172681151%26uid%3D117697293&docId=4d0d9716-526a-45ed-a1b5-89818a21822c&page=2Q3CQL1IB0f3#?folder_id=home&browser=icon)
