@@ -49,6 +49,20 @@ b. Description
 > > 5. Check the tableau to see if there are any exposed cards in the tableau that could go up with partial stack moving
 > > 6. Check to see if any moves can be made in the tableau
 > > > If there is a card that can be moved into the foundation that is under multiple face-up card, move the top of the stack if possible.
+
+> iv. Other Strategy
+> > 1. Go until win, 1000 turns, or 3 times through deck 
+> > 2. Check deck for cards/reset 
+> > 3. Check cards in Tableau to move to foundation 
+> > 4. Move cards between tableau stack 
+> > 5. Repeat 3-4 until no more moves or infinite loop happens 
+> > 6. Draw card 
+> > 7. Check talon for move to foundation or until talon is empty 
+> > 8. Check talon for move to tableau or until talon is empty 
+> > 9. Check for moves in Tableau 
+> > 10. Check for moves in foundation 
+> > 11. Repeat 7-10 until no moves or infinite loops happen 
+> > 12. Repeat 1-11 until game is lost or won 
  
 ## VI. Alternative Solutions 
 a. Java versus Python
