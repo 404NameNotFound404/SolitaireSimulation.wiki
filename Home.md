@@ -1,1 +1,1 @@
-Welcome to the SolitaireSimulation wiki for team 404 Name Not Found!
+![](https://github.com/404NameNotFound404/SolitaireSimulation/blob/main/Screen%20Shot%202020-10-16%20at%203.22.59%20PM.png)
