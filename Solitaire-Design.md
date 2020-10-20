@@ -1,8 +1,8 @@
 Authors: Anna Nguyen, Katie Mendel, Andrew Heroux, Nathan Drees, Mia Li
 ## I. Overview
-The purpose of this project is to design a simulation of simple Klondike solitaire that is played using a procedural strategy in Java. It will follow the rules of Klondike solitaire, except only allowing three passes through the deck. The game strategies will be automatically executed from a predefined set of rules that we as developers will set. Strategy can be changed from run to run so that it is easy to compare the success of each strategy and figure out which is generally better. 
+The purpose of this project is to design a simulation of simple Klondike solitaire that is played using a procedural strategy in Java. It will follow the rules of Klondike solitaire, except only allowing three passes through the deck. The game strategies will be automatically executed from a predefined set of rules that we as developers will set. Strategy can be changed from run to run so that it is easy to compare the success of each strategy and figure out which ones perform better. 
 ## II. Context
-It is impossible to calculate the probability of winning a game of Klondike solitaire because there are too many different possibilities. To find optimal strategies, the simulation described above will generate success statistics for each run. Statistics will include winning percentage over many games, mean number of moves until game termination, and average time per game. To validate the simulation, it will be tested on decks with a known shuffled order. Some of the orderings will be winnable while others will be unwinnable. We will ensure that our program matches the expected outcome. 
+It is impossible to calculate the probability of winning a game of Klondike solitaire because there are too many different possibilities. To find optimal strategies, the simulation described above will generate success statistics for each run. Statistics will include winning percentage over many games, the mean number of moves for the winnable game, and average move time for all games play. To validate the simulation, it will be tested on decks with a known shuffled order. Some of the orderings will be winnable while others will be unwinnable. We will ensure that our program matches the expected outcome. 
 ## III. Goals and Non-goals
 ### Goals
 * Have strategy easy to change and save after game.  
@@ -24,7 +24,7 @@ It is impossible to calculate the probability of winning a game of Klondike soli
 * Milestone 5 – Multithreading capabilities 
 * End date – October 22nd 
 ## V. Solution
-a. Class diagram in Lucid Chart: could be found in issues in Team Document repository.
+a. Class diagram in Lucid Chart: could be found in issues in the Team Document repository.
 b. Description
 > i. Game setup
 > > 1. There are seven tableaus each one with at least one face-up card and contain 1 to 7 cards respectively.  
