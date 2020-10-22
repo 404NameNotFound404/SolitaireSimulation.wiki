@@ -42,16 +42,16 @@ _****We compare the performance of 3 strategies by running each: 1750 games and 
 **Results**
 1. The result for step 1: 
 * We run only 44 threads and change the number of games for each thread. Then, we take the average of the time it takes to run a game over 3 runs.
-//Insert chart 1   
+![](https://github.com/404NameNotFound404/SolitaireSimulation/blob/main/misc/control_threads.png)
 * Observation: The performance didn’t improve above 3080 games which are 70 games per thread. Thus, the optimal number of games per thread is 70 games.     
 2. The result for step 2:  
 * We run 70 games per thread and changes the number of thread. The average is calculated by 3 runs of the thread class.
-//Insert chart 2  
+![](https://github.com/404NameNotFound404/SolitaireSimulation/blob/main/misc/control_games.png)
 * Observation: The performance didn’t improve above 25 threads. Thus, the optimal number of threads is 25 threads.    
 3. The result of step 3:  
-//Insert chart 3   
+![](https://github.com/404NameNotFound404/SolitaireSimulation/blob/main/misc/threading_bar_comp.png)
 Observation: Surprisingly, the performance of multi-thread simulation is equal good compare to the performance of linear simulation base on the time it takes to run a game. So, we could examine other criteria.    
-//Insert chart 4   
+![](https://github.com/404NameNotFound404/SolitaireSimulation/blob/main/misc/strategy_comp.png) 
 We decide to choose threads simulation because it performs slightly better.    
 
 
