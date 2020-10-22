@@ -27,7 +27,7 @@
 * vii. Move the stack of cards between tableaus 
 * viii. Do the last 3 steps (v, vi, vii) until can’t move any cards 
 
-**We compare the performance of 3 strategies by running each: 1750 games and take an average of 3 times. In conclusion, the third strategy results in the best win percentage among the 3 strategies, which is around 24%. Thus, we recommend using the third strategy.  **
+_****We compare the performance of 3 strategies by running each: 1750 games and take an average of 3 times. In conclusion, the third strategy results in the best win percentage among the 3 strategies, which is around 24%. Thus, we recommend using the third strategy.****_
 
 ## II. Experiment on multiple threads 
 **Steps**
