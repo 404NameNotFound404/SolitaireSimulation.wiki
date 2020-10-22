@@ -40,10 +40,12 @@
 - We didn’t choose to use the number of moves/second, because the number of moves fluctuates even when we run the same number of games.  
 
 **Results**
-1. The result for step 1:  
+1. The result for step 1: 
+* We run only 44 threads and change the number of games for each thread. Then, we take the average of the time it takes to run a game over 3 runs.
 //Insert chart 1   
 * Observation: The performance didn’t improve above 3080 games which are 70 games per thread. Thus, the optimal number of games per thread is 70 games.     
 2. The result for step 2:  
+* We run 70 games per thread and changes the number of thread. The average is calculated by 3 runs of the thread class.
 //Insert chart 2  
 * Observation: The performance didn’t improve above 25 threads. Thus, the optimal number of threads is 25 threads.    
 3. The result of step 3:  
