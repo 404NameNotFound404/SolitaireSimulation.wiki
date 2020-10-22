@@ -40,16 +40,16 @@
 - We didn’t choose to use the number of moves/second, because the number of moves fluctuates even when we run the same number of games.  
 
 **Results**
-1. The result for step 1:
-//Insert chart 1
-* Observation: The performance didn’t improve above 3080 games which are 70 games per thread. Thus, the optimal number of games per thread is 70 games.   
-2. The result for step 2:
-//Insert chart 2
-* Observation: The performance didn’t improve above 25 threads. Thus, the optimal number of threads is 25 threads. 
-3. The result of step 3:
-//Insert chart 3
-Observation: Surprisingly, the performance of multi-thread simulation is equal good compare to the performance of linear simulation base on the time it takes to run a game. So, we could examine other criteria.  
-//Insert chart 4
-We decide to choose threads simulation because it performs slightly better.  
+1. The result for step 1:  
+//Insert chart 1   
+* Observation: The performance didn’t improve above 3080 games which are 70 games per thread. Thus, the optimal number of games per thread is 70 games.     
+2. The result for step 2:  
+//Insert chart 2  
+* Observation: The performance didn’t improve above 25 threads. Thus, the optimal number of threads is 25 threads.    
+3. The result of step 3:  
+//Insert chart 3   
+Observation: Surprisingly, the performance of multi-thread simulation is equal good compare to the performance of linear simulation base on the time it takes to run a game. So, we could examine other criteria.    
+//Insert chart 4   
+We decide to choose threads simulation because it performs slightly better.    
 
 
